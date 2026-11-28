@@ -63,6 +63,7 @@ A collection of LeetCode questions solved by me
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2390-removing-stars-from-a-string](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/2390-removing-stars-from-a-string) |
 | [3163-string-compression-iii](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/3163-string-compression-iii) |
 ## Hash Table
 |  |
@@ -170,6 +171,7 @@ A collection of LeetCode questions solved by me
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0867-transpose-matrix) |
+| [2390-removing-stars-from-a-string](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/2390-removing-stars-from-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3925-concatenate-array-with-reverse](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/3925-concatenate-array-with-reverse) |
 ## Linked List
@@ -212,6 +214,7 @@ A collection of LeetCode questions solved by me
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0020-valid-parentheses) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1019-next-greater-node-in-linked-list) |
+| [2390-removing-stars-from-a-string](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
 |  |
 | ------- |
