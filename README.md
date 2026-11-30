@@ -30,6 +30,7 @@ A collection of LeetCode questions solved by me
 | [0977-squares-of-a-sorted-array](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0977-squares-of-a-sorted-array) |
 | [1002-find-common-characters](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1002-find-common-characters) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1019-next-greater-node-in-linked-list) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1313-decompress-run-length-encoded-list](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1313-decompress-run-length-encoded-list) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1637-widest-vertical-area-between-two-points-containing-no-points) |
