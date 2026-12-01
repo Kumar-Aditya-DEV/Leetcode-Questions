@@ -40,6 +40,7 @@ A collection of LeetCode questions solved by me
 | [2029-stone-game-ix](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/2029-stone-game-ix) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2678-number-of-senior-citizens](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/2678-number-of-senior-citizens) |
+| [2965-find-missing-and-repeated-values](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/2965-find-missing-and-repeated-values) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions solved by me
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0594-longest-harmonious-subsequence) |
 | [1002-find-common-characters](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1002-find-common-characters) |
+| [2965-find-missing-and-repeated-values](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/2965-find-missing-and-repeated-values) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Sliding Window
@@ -141,6 +143,7 @@ A collection of LeetCode questions solved by me
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [2029-stone-game-ix](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/2029-stone-game-ix) |
+| [2965-find-missing-and-repeated-values](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/2965-find-missing-and-repeated-values) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3828-final-element-after-subarray-deletions](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/3828-final-element-after-subarray-deletions) |
@@ -249,6 +252,7 @@ A collection of LeetCode questions solved by me
 | ------- |
 | [0048-rotate-image](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0048-rotate-image) |
 | [0867-transpose-matrix](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0867-transpose-matrix) |
+| [2965-find-missing-and-repeated-values](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Greedy
 |  |
 | ------- |
