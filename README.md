@@ -15,6 +15,7 @@ A collection of LeetCode questions solved by me
 | [0078-subsets](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0078-subsets) |
 | [0118-pascals-triangle](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0118-pascals-triangle) |
 | [0189-rotate-array](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0204-count-primes) |
 | [0318-maximum-product-of-word-lengths](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0318-maximum-product-of-word-lengths) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0485-max-consecutive-ones) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions solved by me
 | [0066-plus-one](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0204-count-primes) |
 | [0509-fibonacci-number](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1025-divisor-game) |
@@ -207,6 +209,7 @@ A collection of LeetCode questions solved by me
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0204-count-primes) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Design
 |  |
@@ -305,4 +308,20 @@ A collection of LeetCode questions solved by me
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0493-reverse-pairs) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
