@@ -336,10 +336,12 @@ A collection of LeetCode questions solved by me
 ## Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0101-symmetric-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0101-symmetric-tree) |
 ## Breadth-First Search
 |  |
@@ -348,5 +350,10 @@ A collection of LeetCode questions solved by me
 ## Binary Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0101-symmetric-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
