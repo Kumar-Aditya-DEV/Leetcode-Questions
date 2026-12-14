@@ -7,6 +7,7 @@ A collection of LeetCode questions solved by me
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0016-3sum-closest) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0035-search-insert-position) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions solved by me
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0016-3sum-closest) |
 | [0242-valid-anagram](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0242-valid-anagram) |
 | [0594-longest-harmonious-subsequence](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0594-longest-harmonious-subsequence) |
@@ -124,6 +126,7 @@ A collection of LeetCode questions solved by me
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0016-3sum-closest) |
 | [0061-rotate-list](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
