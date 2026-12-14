@@ -14,6 +14,7 @@ A collection of LeetCode questions solved by me
 | [0066-plus-one](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0078-subsets) |
 | [0118-pascals-triangle](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0118-pascals-triangle) |
+| [0134-gas-station](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0134-gas-station) |
 | [0189-rotate-array](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0204-count-primes) |
 | [0318-maximum-product-of-word-lengths](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0318-maximum-product-of-word-lengths) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions solved by me
 ## Greedy
 |  |
 | ------- |
+| [0134-gas-station](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0134-gas-station) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [2029-stone-game-ix](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/2029-stone-game-ix) |
 ## Minimax
