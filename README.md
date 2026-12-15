@@ -351,10 +351,12 @@ A collection of LeetCode questions solved by me
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0101-symmetric-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0101-symmetric-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -364,4 +366,12 @@ A collection of LeetCode questions solved by me
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/0098-validate-binary-search-tree) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1971-find-if-path-exists-in-graph) |
+## Graph Theory
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/Kumar-Aditya-DEV/Leetcode-Questions/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
